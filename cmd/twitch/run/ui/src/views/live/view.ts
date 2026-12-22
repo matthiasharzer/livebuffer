@@ -1,13 +1,13 @@
-import '../../components/Video';
-import '../../components/StreamInfoBox';
-import '../../components/BackButton';
-import '../../components/ViewLayout';
+import '../../components/Video.ts';
+import '../../components/StreamInfoBox.ts';
+import '../../components/BackButton.ts';
+import '../../components/ViewLayout.ts';
 import { Task } from '@lit/task';
 import { css, html } from 'lit';
 import { property, query } from 'lit/decorators.js';
-import type { Video } from '../../components/Video';
-import { Component } from '../../litutil/Component';
-import { fetchLiveStream, type StreamInfo } from '../../services/streams';
+import type { Video } from '../../components/Video.ts';
+import { Component } from '../../litutil/Component.ts';
+import { fetchLiveStream, type StreamInfo } from '../../services/streams.ts';
 
 const expectedClipTimeOffsetSeconds = 30; // seconds
 

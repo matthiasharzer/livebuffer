@@ -1,16 +1,16 @@
-import '../../components/Video';
-import '../../components/Button';
-import '../../components/DurationInput';
-import '../../components/BackButton';
-import '../../components/ViewLayout';
+import '../../components/Video.ts';
+import '../../components/Button.ts';
+import '../../components/DurationInput.ts';
+import '../../components/BackButton.ts';
+import '../../components/ViewLayout.ts';
 import { Task } from '@lit/task';
 import { css, html } from 'lit';
 import { property, query, state } from 'lit/decorators.js';
 import { ifDefined } from 'lit/directives/if-defined.js';
-import type { Video } from '../../components/Video';
-import { Component } from '../../litutil/Component';
-import { formatDurationParts } from '../../services/formatDuration';
-import { fetchStream, type StreamInfo } from '../../services/streams';
+import type { Video } from '../../components/Video.ts';
+import { Component } from '../../litutil/Component.ts';
+import { formatDurationParts } from '../../services/formatDuration.ts';
+import { fetchStream, type StreamInfo } from '../../services/streams.ts';
 
 export class ClipView extends Component {
 	static styles = css`

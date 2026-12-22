@@ -1,8 +1,8 @@
 import { css, html } from 'lit';
 import { property } from 'lit/decorators.js';
-import { Component } from '../litutil/Component';
-import { formatDuration } from '../services/formatDuration';
-import type { StreamInfo } from '../services/streams';
+import { Component } from '../litutil/Component.ts';
+import { formatDuration } from '../services/formatDuration.ts';
+import type { StreamInfo } from '../services/streams.ts';
 
 export class StreamInfoBox extends Component {
 	static styles = css`

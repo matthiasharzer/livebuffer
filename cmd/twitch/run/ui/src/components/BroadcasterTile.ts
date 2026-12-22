@@ -1,9 +1,9 @@
-import './StreamTile';
-import './Button';
+import './StreamTile.ts';
+import './Button.ts';
 import { css, html } from 'lit';
 import { property } from 'lit/decorators.js';
-import { Component } from '../litutil/Component';
-import type { BroadcasterInfo } from '../services/streams';
+import { Component } from '../litutil/Component.ts';
+import type { BroadcasterInfo } from '../services/streams.ts';
 
 export class BroadcasterTile extends Component {
 	static styles = css`

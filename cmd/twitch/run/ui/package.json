@@ -19,6 +19,7 @@
 		"format": "biome check --write",
 		"build": "esbuild --bundle --format=esm --splitting --outdir=public/dist --keep-names src/index.ts",
 		"typecheck": "tsc --noEmit",
-		"watch": "esbuild --bundle --format=esm --splitting --outdir=public/dist --keep-names --sourcemap --watch src/index.ts"
+		"watch": "esbuild --bundle --format=esm --splitting --outdir=public/dist --keep-names --sourcemap --watch src/index.ts",
+		"qa": "biome check --error-on-warnings && tsc --noEmit && esbuild --bundle --format=esm --splitting --outdir=public/dist --keep-names src/index.ts"
 	}
 }
