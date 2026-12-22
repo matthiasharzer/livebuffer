@@ -1,8 +1,8 @@
-import './Spinner';
+import './Spinner.ts';
 import { css, html } from 'lit';
 import { property } from 'lit/decorators.js';
 import { ifDefined } from 'lit/directives/if-defined.js';
-import { Component } from '../litutil/Component';
+import { Component } from '../litutil/Component.ts';
 
 type Variant = 'primary' | 'secondary' | 'plain';
 

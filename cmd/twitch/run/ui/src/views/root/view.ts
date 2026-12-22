@@ -1,9 +1,9 @@
-import '../../components/BroadcasterTile';
-import '../../components/ViewLayout';
+import '../../components/BroadcasterTile.ts';
+import '../../components/ViewLayout.ts';
 import { Task } from '@lit/task';
 import { css, html } from 'lit';
-import { Component } from '../../litutil/Component';
-import { type BroadcasterInfo, fetchBroadcasters } from '../../services/streams';
+import { Component } from '../../litutil/Component.ts';
+import { type BroadcasterInfo, fetchBroadcasters } from '../../services/streams.ts';
 
 export class RootView extends Component {
 	static styles = css`

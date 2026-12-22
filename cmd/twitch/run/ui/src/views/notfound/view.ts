@@ -1,7 +1,7 @@
 import { css, html } from 'lit';
-import { Component } from '../../litutil/Component';
-import '../../components/BackButton';
-import '../../components/ViewLayout';
+import { Component } from '../../litutil/Component.ts';
+import '../../components/BackButton.ts';
+import '../../components/ViewLayout.ts';
 
 export class NotFound extends Component {
 	static styles = css`
