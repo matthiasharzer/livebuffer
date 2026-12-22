@@ -2,7 +2,7 @@ import Hls, { type HlsConfig } from 'hls.js';
 import { css, html, type PropertyValues } from 'lit';
 import { property, state } from 'lit/decorators.js';
 import { createRef, type Ref, ref } from 'lit/directives/ref.js';
-import { Component } from '../litutil/Component';
+import { Component } from '../litutil/Component.ts';
 
 export class Video extends Component {
 	static styles = css`

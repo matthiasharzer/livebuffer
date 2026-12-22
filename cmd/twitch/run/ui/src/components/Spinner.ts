@@ -1,5 +1,5 @@
 import { css, html } from 'lit';
-import { Component } from '../litutil/Component';
+import { Component } from '../litutil/Component.ts';
 
 export class Spinner extends Component {
 	static styles = css`

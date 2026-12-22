@@ -1,7 +1,7 @@
-import './Button';
+import './Button.ts';
 import { css, html } from 'lit';
 import { property } from 'lit/decorators.js';
-import { Component } from '../litutil/Component';
+import { Component } from '../litutil/Component.ts';
 
 export class BackButton extends Component {
 	static styles = css`

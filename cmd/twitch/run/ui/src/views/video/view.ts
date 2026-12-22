@@ -1,14 +1,14 @@
-import '../../components/Video';
-import '../../components/StreamInfoBox';
-import '../../components/BackButton';
-import '../../components/ViewLayout';
-import '../../components/MutedSegmentsBox';
+import '../../components/Video.ts';
+import '../../components/StreamInfoBox.ts';
+import '../../components/BackButton.ts';
+import '../../components/ViewLayout.ts';
+import '../../components/MutedSegmentsBox.ts';
 import { Task } from '@lit/task';
 import { css, html } from 'lit';
 import { property, query } from 'lit/decorators.js';
-import type { Video } from '../../components/Video';
-import { Component } from '../../litutil/Component';
-import { fetchStream, type StreamInfo } from '../../services/streams';
+import type { Video } from '../../components/Video.ts';
+import { Component } from '../../litutil/Component.ts';
+import { fetchStream, type StreamInfo } from '../../services/streams.ts';
 
 export class VideoView extends Component {
 	static styles = css`
