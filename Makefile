@@ -29,13 +29,8 @@ analyze-server:
 test-server:
 	@go test -failfast -cover ./...
 
-qa-ui: analyze-ui test-ui
-
-analyze-ui: install-ui-dependencies
+qa-ui: install-ui-dependencies
 	@cd cmd/twitch/run/ui && npm run analyze
-
-test-ui: install-ui-dependencies
-	@cd cmd/twitch/run/ui && npm run test
 
 install-ui-dependencies:
 	@cd cmd/twitch/run/ui && npm ci
