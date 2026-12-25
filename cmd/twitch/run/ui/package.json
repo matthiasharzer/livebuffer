@@ -2,9 +2,9 @@
 	"name": "livebuffer-ui",
 	"version": "1.0.0",
 	"devDependencies": {
-		"@biomejs/biome": "2.6.10",
+		"@biomejs/biome": "2.6.11",
 		"esbuild": "0.28.2",
-		"typescript": "7.0.2"
+		"typescript": "7.1.2"
 	},
 	"dependencies": {
 		"@lit-labs/router": "0.1.4",
