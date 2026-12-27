@@ -1,7 +1,7 @@
 import { css, html } from 'lit';
 import { property, state } from 'lit/decorators.js';
-import { Component } from '../litutil/Component';
-import { formatDuration } from '../services/formatDuration';
+import { Component } from '../litutil/Component.ts';
+import { formatDuration } from '../services/formatDuration.ts';
 
 const DURATION_REGEX = /^(\d+h)?\s*([0-5]?[0-9]m)?\s*([0-5]?[0-9]s)?$/;
 const DURATION_REGEX_HMS = /^(\d+):([0-5]?[0-9]):([0-5]?[0-9])$/;

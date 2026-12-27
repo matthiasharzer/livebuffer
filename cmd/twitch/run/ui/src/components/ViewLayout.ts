@@ -1,6 +1,6 @@
 import { css, html } from 'lit';
 import { property } from 'lit/decorators.js';
-import { Component } from '../litutil/Component';
+import { Component } from '../litutil/Component.ts';
 
 export class ViewLayout extends Component {
 	static styles = css`
