@@ -1,4 +1,4 @@
-FROM node:26.12-trixie-slim AS build-ui
+FROM node:26.14-trixie-slim AS build-ui
 
 WORKDIR /app
 
@@ -9,7 +9,7 @@ WORKDIR /app/cmd/twitch/run/ui
 RUN npm ci && \
 		npm run build
 
-FROM golang:1.27.3-alpine3.24 AS build
+FROM golang:1.27.5-alpine3.24 AS build
 
 ARG version=unknown
 
@@ -35,7 +35,7 @@ RUN go build  \
     -ldflags "-X github.com/matthiasharzer/livebuffer/cmd/version.version=$version"  \
     ./main.go
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk update && \
 		apk add --no-cache ffmpeg streamlink
