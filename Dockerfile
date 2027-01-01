@@ -1,4 +1,4 @@
-FROM node:26.14-trixie-slim AS build-ui
+FROM node:26.15-trixie-slim AS build-ui
 
 WORKDIR /app
 
